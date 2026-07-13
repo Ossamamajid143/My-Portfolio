@@ -1,0 +1,6 @@
+{
+  "name": "Ossama Majid Portfolio",
+  "description": "Premium Awwwards-inspired Full Stack Developer Portfolio for Ossama Majid. Engineered with a glassmorphic aesthetic, custom interactive particle canvas, 3D tilt cards, and a smart, server-side Gemini AI twin.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
