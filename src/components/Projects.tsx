@@ -12,22 +12,22 @@ import { Project } from '../types';
 import SectionHeader from './SectionHeader';
 
 // ==========================================
-// PREMIUM HIGH-FIDELITY PROJECT SCREENSHOTS
+// PROJECT SCREENSHOTS
 // ==========================================
 // @ts-ignore
 import tradeMateImg from '../assets/images/trade_mate_mockup_1783862541568.jpg';
 // @ts-ignore
 import propfirmReviewsImg from '../assets/images/propfirm_reviews_mockup_1783862560322.jpg';
 // @ts-ignore
-import businessAiImg from '../assets/images/business_ai_mockup_1783862580017.jpg';
+import businessAiImg from '../assets/images/Buisness AI Dashboard.png';
 // @ts-ignore
-import gta6PortalImg from '../assets/images/gta6_portal_mockup_1783862595605.jpg';
+import gta6PortalImg from '../assets/images/Gta6 hub.png';
 // @ts-ignore
-import vitaloomStoreImg from '../assets/images/vitaloom_store_mockup_1783862610662.jpg';
+import vitaloomStoreImg from '../assets/images/Vitaloom.png';
 // @ts-ignore
-import hrmsConsoleImg from '../assets/images/hrms_console_mockup_1783862626070.jpg';
+import hrmsConsoleImg from '../assets/images/HRMS .png';
 // @ts-ignore
-import ecoEcommerceImg from '../assets/images/eco_ecommerce_mockup_1783862643932.jpg';
+import ecoEcommerceImg from '../assets/images/Eco. Solutions.png';
 
 // ==========================================
 // INTERACTIVE PREMIUM BROWSER MOCKUP WRAPPER

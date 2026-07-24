@@ -21,7 +21,7 @@ async function startServer() {
         apiKey: apiKey,
         httpOptions: {
           headers: {
-            'User-Agent': 'aistudio-build',
+            'User-Agent': 'ossama-portfolio',
           }
         }
       });

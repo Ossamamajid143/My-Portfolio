@@ -11,7 +11,6 @@ export interface Project {
   tag: string;
   mockUrl?: string;
   githubUrl?: string;
-  imageUrl?: string;
 }
 
 export interface Experience {

@@ -1,19 +1,4 @@
-import { Project, Experience, Education, Certificate, SkillCategory } from './types';
-
-// @ts-ignore
-import tradeMateImg from './assets/images/trade_mate_mockup_1783862541568.jpg';
-// @ts-ignore
-import propfirmReviewsImg from './assets/images/propfirm_reviews_mockup_1783862560322.jpg';
-// @ts-ignore
-import businessAiImg from './assets/images/business_ai_mockup_1783862580017.jpg';
-// @ts-ignore
-import gta6PortalImg from './assets/images/gta6_portal_mockup_1783862595605.jpg';
-// @ts-ignore
-import vitaloomStoreImg from './assets/images/vitaloom_store_mockup_1783862610662.jpg';
-// @ts-ignore
-import hrmsConsoleImg from './assets/images/hrms_console_mockup_1783862626070.jpg';
-// @ts-ignore
-import ecoEcommerceImg from './assets/images/eco_ecommerce_mockup_1783862643932.jpg';
+import { Project, Experience, Certificate } from './types';
 
 export const personalInfo = {
   name: 'Ossama Majid',
@@ -108,8 +93,7 @@ export const projects: Project[] = [
     solutions: 'Utilized React memoization techniques, debounced state transitions, and isolated charting widgets.',
     tag: 'Frontend',
     githubUrl: 'https://github.com/Ossamamajid143/Trade-Mate',
-    mockUrl: 'https://trade-mate-brokerage.vercel.app',
-    imageUrl: tradeMateImg
+    mockUrl: 'https://trade-mate-brokerage.vercel.app'
   },
   {
     id: 'propfirm-reviews',
@@ -131,8 +115,7 @@ export const projects: Project[] = [
     solutions: 'Engineered client-side loaders, implemented request retries, and configured intelligent server caching.',
     tag: 'AI Integration',
     githubUrl: 'https://github.com/Ossamamajid143/PropFirm-Reviews',
-    mockUrl: 'https://propfirm-reviews.ai',
-    imageUrl: propfirmReviewsImg
+    mockUrl: 'https://propfirm-reviews.ai'
   },
   {
     id: 'business-ai-dashboard',
@@ -154,8 +137,7 @@ export const projects: Project[] = [
     solutions: 'Built clean client-side formatting adaptors and decoupled rendering pipelines.',
     tag: 'Analytics',
     githubUrl: 'https://github.com/Ossamamajid143/Business-AI-Dashboard',
-    mockUrl: 'https://business-ai-dashboard.vercel.app',
-    imageUrl: businessAiImg
+    mockUrl: 'https://business-ai-dashboard.vercel.app'
   },
   {
     id: 'gta6',
@@ -177,8 +159,7 @@ export const projects: Project[] = [
     solutions: 'Optimized motion animation layers and leveraged Hardware-Accelerated hardware transitions.',
     tag: 'AI & Gaming',
     githubUrl: 'https://github.com/Ossamamajid143/GTA6',
-    mockUrl: 'https://gta6-ai-portal.vercel.app',
-    imageUrl: gta6PortalImg
+    mockUrl: 'https://gta6-ai-portal.vercel.app'
   },
   {
     id: 'vitaloom-store',
@@ -200,8 +181,7 @@ export const projects: Project[] = [
     solutions: 'Utilized worker threads and requestAnimationFrame loops to isolate dashboard rendering tasks.',
     tag: 'E-commerce',
     githubUrl: 'https://github.com/Ossamamajid143/Vitaloom-Store',
-    mockUrl: 'https://vitaloom-store.vercel.app',
-    imageUrl: vitaloomStoreImg
+    mockUrl: 'https://vitaloom-store.vercel.app'
   },
   {
     id: 'hrms',
@@ -223,8 +203,7 @@ export const projects: Project[] = [
     solutions: 'Implemented advanced database query indexing, structured caching strategies, and efficient connection pooling.',
     tag: 'Full Stack',
     githubUrl: 'https://github.com/Ossamamajid143/HRMS',
-    mockUrl: 'https://hrms-portal.corporate',
-    imageUrl: hrmsConsoleImg
+    mockUrl: 'https://hrms-portal.corporate'
   },
   {
     id: 'eco-ecommerce',
@@ -246,51 +225,7 @@ export const projects: Project[] = [
     solutions: 'Deployed modern picture loaders, optimized tailwind utilities, and deferred non-essential script loads.',
     tag: 'E-commerce',
     githubUrl: 'https://github.com/Ossamamajid143/ECO-eCommerce',
-    mockUrl: 'https://eco-store.app',
-    imageUrl: ecoEcommerceImg
-  }
-];
-
-export const skillCategories: SkillCategory[] = [
-  {
-    category: 'Frontend',
-    skills: [
-      { name: 'React', level: 95 },
-      { name: 'Next.js', level: 90 },
-      { name: 'JavaScript', level: 95 },
-      { name: 'TypeScript', level: 90 },
-      { name: 'Tailwind CSS', level: 98 },
-      { name: 'Redux Toolkit', level: 85 },
-      { name: 'Zustand', level: 88 },
-      { name: 'React Router', level: 92 }
-    ]
-  },
-  {
-    category: 'Backend',
-    skills: [
-      { name: 'Node.js', level: 90 },
-      { name: 'Express', level: 92 },
-      { name: 'REST APIs', level: 95 },
-      { name: 'JWT Security', level: 90 },
-      { name: 'Drizzle ORM', level: 85 }
-    ]
-  },
-  {
-    category: 'Database & Cloud',
-    skills: [
-      { name: 'PostgreSQL', level: 88 },
-      { name: 'MongoDB', level: 90 },
-      { name: 'AWS (S3/EC2)', level: 80 }
-    ]
-  },
-  {
-    category: 'Tools & Soft Skills',
-    skills: [
-      { name: 'Git & GitHub', level: 92 },
-      { name: 'Problem Solving', level: 95 },
-      { name: 'API Integration', level: 96 },
-      { name: 'Communication', level: 90 }
-    ]
+    mockUrl: 'https://eco-store.app'
   }
 ];
 
@@ -340,36 +275,3 @@ export const certificates: Certificate[] = [
     date: '2026'
   }
 ];
-
-export const education: Education[] = [
-  {
-    degree: 'Bachelor of Computer Science',
-    institution: 'Forman Christian College University',
-    period: '2022 - 2026'
-  },
-  {
-    degree: 'Intermediate in Computer Science (ICS)',
-    institution: 'Forman Christian College',
-    period: '2020 - 2022'
-  },
-  {
-    degree: 'Matriculation (Computer Science)',
-    institution: 'The Educators',
-    period: '2018 - 2020'
-  }
-];
-
-export const achievements = [
-  'Successfully architected and deployed corporate HRMS portal reducing leave filing errors to 0%.',
-  'Engineered trade analytics panel in Trade-Mate maintaining sub-second updates using state-of-the-art caching.',
-  'Pioneered AI integration reviews system summarizing over 10,000 feedback data blocks daily.',
-  'Reduced custom state re-render counts in Next.js applications by 45% using advanced profiling.',
-  'Spearheaded modern responsive codebases for retail platforms boosting mobile organic conversions.'
-];
-
-export const philosophy = {
-  philosophy: 'I believe in creating software that is architecturally clean, visually striking, and intensely satisfying to use. To me, code is not just instructions—it is a medium of creative design.',
-  careerHighlights: 'Transitioning from building single-page react apps to architecting full-scale role-secured enterprise platforms integrated with AI. Over 3+ major systems successfully deployed.',
-  techFocus: 'React/Next.js combined with Node/Express backends, Drizzle ORM, and database indexing. I specialize in designing glassmorphic, high-interaction designs that render at continuous 60 FPS.',
-  whatIBuild: 'Complex Dashboards, SaaS Platforms, Automated Workflows, interactive 3D particle cards, and anything that demands next-level visual design paired with robust security backend servers.'
-};

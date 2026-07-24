@@ -1,49 +1,50 @@
-# Ossama Majid Portfolio
+# Ossama Majid - Portfolio
 
 A modern, interactive, and fully responsive personal portfolio built to showcase my projects, technical skills, certifications, and professional experience.
 
-## ✨ Features
+## Features
 
-- Modern UI with smooth Framer Motion animations
+- Modern glassmorphic UI with smooth Framer Motion animations
 - Fully responsive across all devices
-- Interactive project showcase
-- GitHub activity integration
-- Skills & technologies section
+- Interactive project showcase with 3D tilt cards and lightbox
+- AI-powered chatbot and project review generator
+- Dynamic PDF resume generation
+- Skills and technologies section
 - Professional experience timeline
 - Certificate gallery
 - Contact form
-- Optimized performance and accessibility
 
-## 🛠️ Tech Stack
+## Tech Stack
 
-- React
+- React 19
 - TypeScript
 - Vite
-- Tailwind CSS
-- Framer Motion
-- Gemini API
+- Tailwind CSS v4
+- Express.js
+- Google Gemini API
 - Lucide React
+- Motion (Framer Motion)
+- PDFKit
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 
 - Node.js 18+
 - npm or yarn
-- Gemini API Key
 
 ### Installation
 
 Clone the repository:
 
 ```bash
-git clone https://github.com/yourusername/portfolio.git
+git clone https://github.com/Ossamamajid143/Portfolio.git
 ```
 
 Navigate into the project:
 
 ```bash
-cd portfolio
+cd Portfolio
 ```
 
 Install dependencies:
@@ -52,7 +53,7 @@ Install dependencies:
 npm install
 ```
 
-Create a `.env.local` file in the project root:
+Create a `.env.local` file in the project root (optional - enables AI features):
 
 ```env
 GEMINI_API_KEY=your_api_key_here
@@ -67,25 +68,37 @@ npm run dev
 Open your browser and visit:
 
 ```
-http://localhost:5173
+http://localhost:3000
 ```
 
-## 📁 Project Structure
+## Project Structure
 
 ```text
 src/
 ├── assets/
+│   └── images/          # Project mockup screenshots
 ├── components/
-├── sections/
-├── hooks/
-├── lib/
-├── utils/
-├── styles/
-├── types/
-└── App.tsx
+│   ├── About.tsx        # About section with ID card
+│   ├── AIChatbot.tsx    # Floating AI chatbot widget
+│   ├── CertificatePreview.tsx  # Certificate renderer
+│   ├── Certificates.tsx # Certificate gallery
+│   ├── Contact.tsx      # Contact form
+│   ├── Experience.tsx   # Experience timeline
+│   ├── Footer.tsx       # Footer
+│   ├── Header.tsx       # Navigation header
+│   ├── Hero.tsx         # Hero with particle canvas
+│   ├── Loader.tsx       # Preloader animation
+│   ├── Projects.tsx     # Project gallery with 3D cards
+│   ├── SectionHeader.tsx # Reusable section header
+│   └── TechStack.tsx    # Technology grid
+├── data.ts              # Central data store
+├── index.css            # Global styles
+├── main.tsx             # React entry point
+├── resumePdf.ts         # PDF resume generation
+└── types.ts             # TypeScript interfaces
 ```
 
-## 📦 Build for Production
+## Build for Production
 
 ```bash
 npm run build
@@ -97,19 +110,12 @@ Preview the production build:
 npm run preview
 ```
 
-## 📄 License
-
-This project is open source and available under the MIT License.
-
-## 👨‍💻 Author
+## Author
 
 **Ossama Majid**
 
-Frontend Developer | React.js | Next.js | TypeScript
+Full Stack Developer | React.js | Next.js | TypeScript
 
 - GitHub: https://github.com/Ossamamajid143
 - LinkedIn: https://linkedin.com/in/ossama-majid-431779308
-
----
-
-If you found this project interesting, feel free to ⭐ the repository.
+- Email: osamamajid143@gmail.com
