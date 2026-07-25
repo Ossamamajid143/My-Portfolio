@@ -460,32 +460,9 @@ function ProjectCard({
 
 export default function Projects() {
   const [selectedProject, setSelectedProject] = useState<Project | null>(null);
-  const [aiReview, setAiReview] = useState<string>('');
-  const [loadingReview, setLoadingReview] = useState(false);
-
-  // Trigger Gemini AI Codebase Evaluator
-  const handleGenerateAIReview = async (pTitle: string, pTag: string) => {
-    setLoadingReview(true);
-    setAiReview('');
-    try {
-      const res = await fetch('/api/generate-review', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ firmName: pTitle, category: pTag })
-      });
-      const data = await res.json();
-      setAiReview(data.review);
-    } catch (err) {
-      console.error(err);
-      setAiReview('Failed to contact server-side Gemini system. Please verify backend state.');
-    } finally {
-      setLoadingReview(false);
-    }
-  };
 
   const handleCardClick = (proj: Project) => {
     setSelectedProject(proj);
-    setAiReview('');
   };
 
   // Maps custom tech keys to Lucide icons dynamically inside floating panels
@@ -495,7 +472,7 @@ export default function Projects() {
     if (tech.includes('node') || tech.includes('express') || tech.includes('api')) return Terminal;
     if (tech.includes('postgres') || tech.includes('mongo') || tech.includes('database')) return Database;
     if (tech.includes('jwt') || tech.includes('shield') || tech.includes('auth')) return Shield;
-    if (tech.includes('gemini') || tech.includes('ai')) return Sparkles;
+    if (tech.includes('ai')) return Sparkles;
     return Code2;
   };
 
@@ -737,35 +714,6 @@ export default function Projects() {
                         {selectedProject.solutions}
                       </p>
                     </div>
-                  </div>
-
-                  {/* Interactive AI Review sandbox */}
-                  <div className="p-4 rounded-xl bg-gradient-to-tr from-[#4F8CFF]/10 to-[#8B5CF6]/10 border border-[#4F8CFF]/15 flex flex-col gap-3 relative">
-                    <div className="flex justify-between items-center">
-                      <div className="text-[10px] font-mono text-[#4F8CFF] uppercase tracking-widest flex items-center gap-1 font-bold">
-                        <Sparkles className="w-3.5 h-3.5" />
-                        <span>AI Code Reviewer</span>
-                      </div>
-                      <span className="text-[8px] font-mono text-zinc-500">Gemini 3.5</span>
-                    </div>
-
-                    {aiReview ? (
-                      <div className="text-xs text-zinc-300 font-sans leading-relaxed bg-zinc-950/40 p-3 rounded border border-white/5 max-h-[140px] overflow-y-auto whitespace-pre-line">
-                        {aiReview}
-                      </div>
-                    ) : (
-                      <p className="text-[11px] text-zinc-400 font-sans leading-relaxed">
-                        Need an instant architectural review? Ask our integrated Gemini system to analyze this codebase schema.
-                      </p>
-                    )}
-
-                    <button
-                      onClick={() => handleGenerateAIReview(selectedProject.title, selectedProject.tag)}
-                      disabled={loadingReview}
-                      className="w-full py-2 rounded-lg bg-gradient-to-r from-[#4F8CFF] to-[#8B5CF6] text-white font-mono text-xs font-semibold hover:opacity-90 transition-all disabled:opacity-50 cursor-pointer"
-                    >
-                      {loadingReview ? 'Analyzing Codebases...' : 'Generate AI Evaluation'}
-                    </button>
                   </div>
                 </div>
               </div>

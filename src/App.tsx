@@ -10,8 +10,6 @@ import TechStack from './components/TechStack';
 import Certificates from './components/Certificates';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
-import AIChatbot from './components/AIChatbot';
-
 export default function App() {
   const [loading, setLoading] = useState(true);
   const [scrollProgress, setScrollProgress] = useState(0);
@@ -98,9 +96,6 @@ export default function App() {
               <Certificates />
               <Contact />
             </main>
-
-            {/* AI Assistant Chat twin */}
-            <AIChatbot />
 
             {/* Footer */}
             <Footer />
